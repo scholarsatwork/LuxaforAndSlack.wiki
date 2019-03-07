@@ -1,6 +1,11 @@
 To Scholars@Work students: Please feel to reach out here and periodically follow up and new content will be shared.  
 Good luck with your studies and thanks for letting us join you in your journey with technology!   -Vandy
 
+<p align="center">
+  <img src="./banner.png">
+  <br>
+</p>
+
 #### Luxafor for Slack CLI
 
 Make your [Luxafor](http://luxafor.com/) light change colours in sync with your [Slack](https://slack.com/) statuses.
@@ -11,10 +16,10 @@ Make your [Luxafor](http://luxafor.com/) light change colours in sync with your 
 ## Install
 
 ```shell or bash
-$ git clone git@github.ibm.com:CIO-SETS/Luxafor-for-slack.git
-$ cd luxafor-for-slack
+$ git clone https://github.com/scholarsatwork/LuxaforAndSlack
+$ cd LuxaforAndSlack
 $ npm i
-$ npm i -g luxafor-for-slack
+$ npm i -g LuxaforAndSlack
 ```
 
 ### Credentials
@@ -50,10 +55,10 @@ However, this is a fun one-off project, so my responses may be slow.
 Install dependencies.
 
 ```shell or bash
-$ git clone https://github.com/scholarsatwork/LuxaforForSlack.git
-$ cd luxafor-for-slack
+$ git clone https://github.com/scholarsatwork/LuxaforAndSlack
+$ cd LuxaforAndSlack
 $ npm i
-$ npm i -g luxafor-for-slack
+$ npm i -g LuxaforAndSlack
 ```
 
 * For this to work you will need to install luxafor-api and luxafor-for-slack in global
