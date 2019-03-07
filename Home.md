@@ -1,7 +1,13 @@
 To Scholars@Work students: Please feel to reach out here and periodically follow up and new content will be shared.  
 Good luck with your studies and thanks for letting us join you in your journey with technology!   -Vandy
 
-#### Luxafor for Slack CLI
+## First things first:  
+All you need to get rolling is Node.js. (that will also install npm) 
+npm is used below in the Installation Steps and is a package manager to automatically get all your dependencies.
+
+Click here: https://nodejs.org/en/   then choose the version you want for your OS ( Mac, Windows, Linux )
+
+#### Luxafor for Slack CLI . (Command Line Interface)
 
 Make your [Luxafor](http://luxafor.com/) light change colours in sync with your [Slack](https://slack.com/) statuses.
 
